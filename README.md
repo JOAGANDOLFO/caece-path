@@ -2,97 +2,97 @@
 
 ![CAECE Path cover](assets/cover.svg)
 
-CAECE Path es un mapa academico interactivo pensado para estudiantes de CAECE. Convierte el plan de estudios en una experiencia visual para entender correlativas, seguir el avance real de la carrera y planificar mejor la cursada.
+CAECE Path is an interactive academic map designed for CAECE students. It turns the curriculum into a visual experience that makes it easier to understand prerequisite chains, track real progress, and plan future coursework.
 
-Pero no es el proyecto completo: es la primera parte publica de una iniciativa mas amplia llamada `Survival CAECE`.
+But this is not the full project: it is the first public part of a broader initiative called `Survival CAECE`.
 
-## Demo en vivo
+## Live Demo
 
 [caece-path.vercel.app](https://caece-path.vercel.app)
 
-## Que es Survival CAECE
+## What Is Survival CAECE
 
-`Survival CAECE` es una idea de producto mas grande, pensada como una plataforma escalable para acompanar la vida academica del estudiante de CAECE mas alla de un simple mapa.
+`Survival CAECE` is a larger product vision, designed as a scalable platform to support student life at CAECE beyond a simple curriculum map.
 
-La premisa es simple: muchas de las decisiones importantes de la carrera siguen dependiendo de PDFs, planillas dispersas, informacion informal y experiencia de otros estudiantes. No existe una experiencia central, clara y visual que ayude a entender el recorrido academico de punta a punta.
+The premise is simple: many important academic decisions still depend on PDFs, scattered spreadsheets, informal information, and other students' experience. There is no central, clear, and visual experience that helps students understand their academic path from end to end.
 
-Por esa falta de herramientas realmente utiles otorgadas por la universidad, decidi construir una alternativa propia.
+Because of that lack of genuinely useful tools provided by the university, I decided to build an alternative myself.
 
-## Por que empece por CAECE Path
+## Why I Started With CAECE Path
 
-El primer problema a resolver era el mas visible y transversal: entender el plan de estudios.
+The first problem to solve was the most visible and universal one: understanding the curriculum.
 
-Para muchos estudiantes, leer correlativas, saber que destraba cada materia y dimensionar el progreso real termina siendo mas dificil de lo que deberia. CAECE Path nace para resolver justamente eso, y funciona como la primera capa de `Survival CAECE`.
+For many students, reading prerequisite rules, understanding what each subject unlocks, and measuring real academic progress is harder than it should be. CAECE Path was built to solve exactly that, and it works as the first layer of `Survival CAECE`.
 
-## Que se puede hacer
+## What It Does
 
-- Recorrer el plan por anio y cuatrimestre.
-- Inspeccionar correlativas y relaciones entre materias.
-- Marcar materias aprobadas y ver el progreso acumulado.
-- Buscar materias por nombre o codigo.
-- Consultar oferta de cursada asociada para planificar mejor.
+- Explore the curriculum by year and semester.
+- Inspect prerequisite relationships between subjects.
+- Mark completed subjects and track cumulative progress.
+- Search subjects by name or code.
+- Check course offering information to plan future enrollment.
 
-## Vision del proyecto
+## Project Vision
 
-La idea de `Survival CAECE` no termina en el mapa. El objetivo es construir un ecosistema academico que, con el tiempo, pueda cubrir distintos momentos del recorrido universitario:
+The idea behind `Survival CAECE` does not end with the map. The goal is to build an academic ecosystem that can eventually support different stages of the university journey:
 
-- Comprender el plan y las correlativas.
-- Planificar mejor que cursar despues.
-- Ordenar informacion util para sobrevivir la carrera.
-- Incorporar contexto real aportado por estudiantes.
+- Understand the curriculum and its prerequisite logic.
+- Plan what to take next with more confidence.
+- Organize useful information that helps students navigate the degree.
+- Add real-world context contributed by students.
 
-En otras palabras: pasar de una herramienta puntual a una plataforma academica mas completa.
+In other words, the goal is to grow from a single-purpose tool into a more complete academic platform.
 
-## Vistas del producto
+## Product Views
 
-### Mapa de carrera
+### Curriculum Map
 
 ![Mapa de carrera](assets/map-preview.svg)
 
-Una lectura visual del recorrido academico para entender rapido que materias destraban otras y como se conecta el plan completo.
+A visual reading of the academic path that makes it easier to understand which subjects unlock others and how the full curriculum connects.
 
-### Progreso academico
+### Academic Progress
 
 ![Panel de progreso](assets/progress-preview.svg)
 
-Un panel simple para dimensionar avance, materias habilitadas y estado general del recorrido.
+A simple panel to understand progress, available subjects, and the overall state of the degree path.
 
-### Planeamiento de cursada
+### Course Planning
 
 ![Panel de planeamiento](assets/planning-preview.svg)
 
-Informacion accionable para pasar del mapa a la decision concreta de que conviene cursar despues.
+Actionable information that helps turn the map into a real decision about what to take next.
 
-## En que me enfoque
+## What I Focused On
 
-- Claridad visual del recorrido academico.
-- Menor dependencia de PDFs o planillas tradicionales.
-- Una experiencia mas intuitiva para explorar el plan real.
+- Clear visual understanding of the academic path.
+- Less dependence on PDFs and traditional spreadsheets.
+- A more intuitive way to explore the real curriculum.
 
-## Hacia donde puede crecer
+## Where It Can Grow
 
-Como proyecto mayor, `Survival CAECE` esta pensado para poder expandirse con modulos como:
+As a broader project, `Survival CAECE` is meant to expand with modules such as:
 
-- resenas y referencias de cursada,
-- recursos de supervivencia academica,
-- informacion util para tomar decisiones con menos friccion,
-- nuevas vistas y herramientas sobre el recorrido del estudiante.
+- course reviews and student references,
+- academic survival resources,
+- practical information to make decisions with less friction,
+- new views and tools around the student journey.
 
-CAECE Path es la primera pieza porque resuelve el punto de entrada: entender donde estas parado dentro de la carrera.
+CAECE Path is the first piece because it solves the entry point: understanding where you stand within your degree.
 
-## Estado del proyecto
+## Project Status
 
-- Demo publica disponible.
-- Primera etapa publica de `Survival CAECE`.
-- Codigo fuente privado.
-- Producto en evolucion.
+- Public demo available.
+- First public stage of `Survival CAECE`.
+- Source code is private.
+- Product is evolving.
 
-## Proximos pasos
+## Next Steps
 
-- Ampliar soporte para mas planes y carreras.
-- Mejorar el contexto util por materia.
-- Seguir refinando la experiencia de planificacion.
+- Expand support for more curricula and degree programs.
+- Improve the useful context available for each subject.
+- Continue refining the planning experience.
 
-## Nota
+## Note
 
-Este repositorio funciona como showcase publico del producto. No incluye codigo fuente ni detalles de implementacion.
+This repository works as a public showcase for the product. It does not include source code or implementation details.

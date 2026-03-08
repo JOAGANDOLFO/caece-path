@@ -42,35 +42,43 @@
   <rect x="72" y="72" width="1136" height="496" rx="32" fill="url(#panel)" stroke="rgba(255,255,255,0.08)"/>
   <rect x="72" y="72" width="1136" height="3" fill="url(#accent)"/>
 
-  <rect x="112" y="126" width="142" height="38" rx="19" fill="#0E1318" stroke="#1E2A31"/>
+  <!-- Survival CAECE pill: rect center_x = 112 + 160/2 = 192, but icon+text layout so use icon at left, text centered in remaining space -->
+  <rect x="112" y="126" width="160" height="38" rx="19" fill="#0E1318" stroke="#1E2A31"/>
   <circle cx="136" cy="145" r="6" fill="#53C5C5"/>
-  <text x="154" y="150" fill="#B6C0CA" font-size="16" font-family="Arial, sans-serif">Survival CAECE</text>
+  <text x="200" y="150" fill="#B6C0CA" font-size="16" font-family="Arial, sans-serif" text-anchor="middle">Survival CAECE</text>
 
   <text x="112" y="238" fill="#F6F7F8" font-size="72" font-weight="700" font-family="Arial, sans-serif">CAECE Path</text>
   <text x="112" y="284" fill="#7EDCDC" font-size="28" font-weight="600" font-family="Arial, sans-serif">Interactive academic map for CAECE students</text>
-  <text x="112" y="340" fill="#9AA4AF" font-size="24" font-family="Arial, sans-serif">Correlativas, progreso y planificacion en una</text>
-  <text x="112" y="374" fill="#9AA4AF" font-size="24" font-family="Arial, sans-serif">experiencia visual mas clara que el formato tradicional.</text>
+  <text x="112" y="340" fill="#9AA4AF" font-size="24" font-family="Arial, sans-serif">Prerequisites, progress, and planning in a visual</text>
+  <text x="112" y="374" fill="#9AA4AF" font-size="24" font-family="Arial, sans-serif">experience clearer than the traditional format.</text>
 
+  <!-- Live demo button: center_x = 112 + 192/2 = 208 -->
   <rect x="112" y="426" width="192" height="52" rx="18" fill="url(#accent)"/>
-  <text x="144" y="458" fill="#071012" font-size="20" font-weight="700" font-family="Arial, sans-serif">Ver demo online</text>
+  <text x="208" y="458" fill="#071012" font-size="20" font-weight="700" font-family="Arial, sans-serif" text-anchor="middle">Live demo</text>
 
+  <!-- Private code button: center_x = 322 + 168/2 = 406 -->
   <rect x="322" y="426" width="168" height="52" rx="18" fill="#11161C" stroke="#22303A"/>
-  <text x="356" y="458" fill="#D8DEE4" font-size="20" font-weight="600" font-family="Arial, sans-serif">Codigo privado</text>
+  <text x="406" y="458" fill="#D8DEE4" font-size="20" font-weight="600" font-family="Arial, sans-serif" text-anchor="middle">Private code</text>
 
+  <!-- Right panel: degree map mini preview -->
   <rect x="732" y="132" width="404" height="376" rx="26" fill="#0C1014" stroke="#1D2730"/>
-  <rect x="756" y="158" width="124" height="24" rx="12" fill="#142027"/>
-  <text x="782" y="175" fill="#8FA4B3" font-size="12" font-family="Arial, sans-serif">Mapa de carrera</text>
 
+  <!-- Degree map label: center_x = 756 + 124/2 = 818 -->
+  <rect x="756" y="158" width="124" height="24" rx="12" fill="#142027"/>
+  <text x="818" y="175" fill="#8FA4B3" font-size="12" font-family="Arial, sans-serif" text-anchor="middle">Degree map</text>
+
+  <!-- Year pills: center_x = x + 82/2 = x + 41 -->
   <rect x="756" y="208" width="82" height="34" rx="17" fill="#111922" stroke="#243544"/>
-  <text x="781" y="229" fill="#CBD5DE" font-size="14" font-family="Arial, sans-serif">1er anio</text>
+  <text x="797" y="229" fill="#CBD5DE" font-size="14" font-family="Arial, sans-serif" text-anchor="middle">Year 1</text>
   <rect x="848" y="208" width="82" height="34" rx="17" fill="#111922" stroke="#243544"/>
-  <text x="873" y="229" fill="#CBD5DE" font-size="14" font-family="Arial, sans-serif">2do anio</text>
+  <text x="889" y="229" fill="#CBD5DE" font-size="14" font-family="Arial, sans-serif" text-anchor="middle">Year 2</text>
   <rect x="940" y="208" width="82" height="34" rx="17" fill="#111922" stroke="#243544"/>
-  <text x="964" y="229" fill="#CBD5DE" font-size="14" font-family="Arial, sans-serif">3er anio</text>
+  <text x="981" y="229" fill="#CBD5DE" font-size="14" font-family="Arial, sans-serif" text-anchor="middle">Year 3</text>
 
   <path d="M818 284C858 284 872 308 904 308C936 308 948 274 986 274" stroke="#2D4650" stroke-width="3"/>
   <path d="M822 362C860 362 870 330 904 330C944 330 948 394 986 394" stroke="#2D4650" stroke-width="3"/>
 
+  <!-- Subject cards: left-aligned content with proper padding -->
   <rect x="772" y="262" width="98" height="76" rx="18" fill="#13242A" stroke="#2E4B56"/>
   <text x="788" y="289" fill="#53C5C5" font-size="13" font-family="Arial, sans-serif">MAT101</text>
   <text x="788" y="314" fill="#ECF0F3" font-size="16" font-weight="700" font-family="Arial, sans-serif">Analisis I</text>
@@ -79,10 +87,11 @@
   <text x="788" y="369" fill="#53C5C5" font-size="13" font-family="Arial, sans-serif">ALG102</text>
   <text x="788" y="394" fill="#ECF0F3" font-size="16" font-weight="700" font-family="Arial, sans-serif">Algebra</text>
 
-  <rect x="902" y="286" width="106" height="84" rx="20" fill="#1A2228" stroke="#3C525E"/>
-  <text x="920" y="316" fill="#FACC15" font-size="13" font-family="Arial, sans-serif">PRO201</text>
-  <text x="920" y="343" fill="#F7F8F9" font-size="18" font-weight="700" font-family="Arial, sans-serif">Programacion</text>
-  <text x="920" y="363" fill="#F7F8F9" font-size="18" font-weight="700" font-family="Arial, sans-serif">II</text>
+  <!-- Programacion II card: widened to 120px to fit text -->
+  <rect x="892" y="286" width="120" height="84" rx="20" fill="#1A2228" stroke="#3C525E"/>
+  <text x="908" y="316" fill="#FACC15" font-size="13" font-family="Arial, sans-serif">PRO201</text>
+  <text x="908" y="340" fill="#F7F8F9" font-size="14" font-weight="700" font-family="Arial, sans-serif">Programacion</text>
+  <text x="908" y="358" fill="#F7F8F9" font-size="14" font-weight="700" font-family="Arial, sans-serif">II</text>
 
   <rect x="1024" y="246" width="88" height="72" rx="18" fill="#11161C" stroke="#22303A"/>
   <text x="1040" y="273" fill="#C7D0D8" font-size="13" font-family="Arial, sans-serif">BDD301</text>
@@ -92,11 +101,12 @@
   <text x="1040" y="393" fill="#C7D0D8" font-size="13" font-family="Arial, sans-serif">RED302</text>
   <text x="1040" y="417" fill="#EEF2F5" font-size="16" font-weight="700" font-family="Arial, sans-serif">Redes</text>
 
-  <rect x="734" y="530" width="146" height="24" rx="12" fill="#122027"/>
+  <!-- Bottom legend labels with dot+text pattern -->
+  <rect x="734" y="530" width="172" height="24" rx="12" fill="#122027"/>
   <circle cx="750" cy="542" r="5" fill="#34D399"/>
-  <text x="764" y="547" fill="#9CB3BF" font-size="12" font-family="Arial, sans-serif">Progreso y desbloqueo visible</text>
+  <text x="764" y="547" fill="#9CB3BF" font-size="12" font-family="Arial, sans-serif">Progress and unlock tracking</text>
 
-  <rect x="892" y="530" width="180" height="24" rx="12" fill="#19180E"/>
-  <circle cx="908" cy="542" r="5" fill="#FACC15"/>
-  <text x="922" y="547" fill="#CDBB72" font-size="12" font-family="Arial, sans-serif">Oferta de cursada integrada</text>
+  <rect x="918" y="530" width="190" height="24" rx="12" fill="#19180E"/>
+  <circle cx="934" cy="542" r="5" fill="#FACC15"/>
+  <text x="948" y="547" fill="#CDBB72" font-size="12" font-family="Arial, sans-serif">Integrated course offerings</text>
 </svg>

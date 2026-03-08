@@ -13,43 +13,55 @@
   <rect width="900" height="520" rx="28" fill="url(#bg)"/>
   <rect x="28" y="28" width="844" height="464" rx="24" fill="#10151B" stroke="#1F2933"/>
 
-  <text x="64" y="74" fill="#F5F7F8" font-size="22" font-weight="700" font-family="Arial, sans-serif">Planeamiento de cursada</text>
-  <text x="606" y="74" fill="#7E8B98" font-size="14" font-family="Arial, sans-serif">Busqueda, foco y oferta de comisiones</text>
+  <!-- Header -->
+  <text x="64" y="74" fill="#F5F7F8" font-size="22" font-weight="700" font-family="Arial, sans-serif">Course planning</text>
+  <text x="872" y="74" fill="#7E8B98" font-size="14" font-family="Arial, sans-serif" text-anchor="end">Search, focus, and section offerings</text>
 
+  <!-- Search bar -->
   <rect x="64" y="102" width="382" height="44" rx="22" fill="#0E1419" stroke="#27434D"/>
   <circle cx="92" cy="124" r="8" fill="#53C5C5"/>
-  <text x="112" y="129" fill="#A3B3BE" font-size="15" font-family="Arial, sans-serif">Buscar por codigo o materia</text>
+  <text x="112" y="129" fill="#A3B3BE" font-size="15" font-family="Arial, sans-serif">Search by code or subject</text>
   <rect x="64" y="156" width="382" height="10" rx="5" fill="url(#search)" fill-opacity="0.18"/>
 
+  <!-- Selected subject card -->
   <rect x="64" y="198" width="382" height="250" rx="24" fill="#11161C" stroke="#25303B"/>
-  <text x="88" y="232" fill="#A7B6C2" font-size="12" font-family="Arial, sans-serif">MATERIA SELECCIONADA</text>
+  <text x="88" y="232" fill="#A7B6C2" font-size="12" font-family="Arial, sans-serif">SELECTED SUBJECT</text>
   <text x="88" y="278" fill="#F7F8F9" font-size="30" font-weight="700" font-family="Arial, sans-serif">Programacion II</text>
-  <rect x="88" y="298" width="96" height="30" rx="15" fill="#132128" stroke="#22404B"/>
-  <text x="113" y="317" fill="#DCE5EB" font-size="13" font-family="Arial, sans-serif">2do anio</text>
-  <rect x="196" y="298" width="104" height="30" rx="15" fill="#2A220B" stroke="#655217"/>
-  <text x="220" y="317" fill="#F3D46B" font-size="13" font-family="Arial, sans-serif">Habilitada</text>
 
-  <text x="88" y="362" fill="#7EDCDC" font-size="13" font-family="Arial, sans-serif">Requiere</text>
+  <!-- Year 2 pill: center_x = 88 + 96/2 = 136 -->
+  <rect x="88" y="298" width="96" height="30" rx="15" fill="#132128" stroke="#22404B"/>
+  <text x="136" y="317" fill="#DCE5EB" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">Year 2</text>
+
+  <!-- Available badge: center_x = 196 + 104/2 = 248 -->
+  <rect x="196" y="298" width="104" height="30" rx="15" fill="#2A220B" stroke="#655217"/>
+  <text x="248" y="317" fill="#F3D46B" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">Available</text>
+
+  <text x="88" y="362" fill="#7EDCDC" font-size="13" font-family="Arial, sans-serif">Requires</text>
   <text x="88" y="388" fill="#F1F5F7" font-size="16" font-family="Arial, sans-serif">Analisis I</text>
   <text x="88" y="414" fill="#F1F5F7" font-size="16" font-family="Arial, sans-serif">Algebra</text>
 
-  <text x="250" y="362" fill="#7EDCDC" font-size="13" font-family="Arial, sans-serif">Desbloquea</text>
+  <text x="250" y="362" fill="#7EDCDC" font-size="13" font-family="Arial, sans-serif">Unlocks</text>
   <text x="250" y="388" fill="#F1F5F7" font-size="16" font-family="Arial, sans-serif">Bases de datos</text>
   <text x="250" y="414" fill="#F1F5F7" font-size="16" font-family="Arial, sans-serif">Redes</text>
 
+  <!-- Course offerings panel -->
   <rect x="486" y="102" width="350" height="346" rx="24" fill="#11161C" stroke="#25303B"/>
-  <text x="510" y="136" fill="#A7B6C2" font-size="12" font-family="Arial, sans-serif">OFERTA DE CURSADA</text>
+  <text x="510" y="136" fill="#A7B6C2" font-size="12" font-family="Arial, sans-serif">COURSE OFFERINGS</text>
 
+  <!-- Evening section card -->
   <rect x="510" y="160" width="302" height="82" rx="20" fill="#132128" stroke="#22404B"/>
-  <text x="534" y="188" fill="#F7F8F9" font-size="19" font-weight="700" font-family="Arial, sans-serif">Comision noche</text>
-  <text x="534" y="214" fill="#93A6B3" font-size="14" font-family="Arial, sans-serif">Lun y Mie · 19:00 a 22:00</text>
-  <text x="534" y="236" fill="#7EDCDC" font-size="13" font-family="Arial, sans-serif">Presencial · Docentes cargados</text>
+  <text x="534" y="188" fill="#F7F8F9" font-size="19" font-weight="700" font-family="Arial, sans-serif">Evening section</text>
+  <text x="534" y="214" fill="#93A6B3" font-size="14" font-family="Arial, sans-serif">Mon &amp; Wed · 19:00–22:00</text>
+  <text x="534" y="236" fill="#7EDCDC" font-size="13" font-family="Arial, sans-serif">In-person · Faculty assigned</text>
 
+  <!-- Afternoon section card -->
   <rect x="510" y="258" width="302" height="82" rx="20" fill="#11161C" stroke="#25303B"/>
-  <text x="534" y="286" fill="#F7F8F9" font-size="19" font-weight="700" font-family="Arial, sans-serif">Comision tarde</text>
-  <text x="534" y="312" fill="#93A6B3" font-size="14" font-family="Arial, sans-serif">Mar y Jue · 15:00 a 18:00</text>
-  <text x="534" y="334" fill="#F3D46B" font-size="13" font-family="Arial, sans-serif">Modalidad mixta</text>
+  <text x="534" y="286" fill="#F7F8F9" font-size="19" font-weight="700" font-family="Arial, sans-serif">Afternoon section</text>
+  <text x="534" y="312" fill="#93A6B3" font-size="14" font-family="Arial, sans-serif">Tue &amp; Thu · 15:00–18:00</text>
+  <text x="534" y="334" fill="#F3D46B" font-size="13" font-family="Arial, sans-serif">Hybrid mode</text>
 
+  <!-- Bottom info text -->
   <rect x="510" y="356" width="302" height="60" rx="18" fill="#0F1318" stroke="#202A33"/>
-  <text x="534" y="392" fill="#97A5B1" font-size="14" font-family="Arial, sans-serif">La informacion acompania la decision, no solo el mapa.</text>
+  <text x="661" y="392" fill="#97A5B1" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">Information that supports the</text>
+  <text x="661" y="410" fill="#97A5B1" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">decision, not just the map.</text>
 </svg>

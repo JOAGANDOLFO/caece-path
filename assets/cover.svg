@@ -1,0 +1,102 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="160" y1="40" x2="1120" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14171C"/>
+      <stop offset="1" stop-color="#090B0E"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="312" y1="124" x2="992" y2="516" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D2229"/>
+      <stop offset="1" stop-color="#101318"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="344" y1="356" x2="872" y2="198" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#53C5C5"/>
+      <stop offset="1" stop-color="#7EDCDC"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="768" y1="258" x2="1040" y2="418" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FACC15"/>
+      <stop offset="1" stop-color="#EAB308"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 120) rotate(31.75) scale(460 340)">
+      <stop stop-color="#53C5C5" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#53C5C5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 520) rotate(180) scale(420 280)">
+      <stop stop-color="#FACC15" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#FACC15" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="0" y="0" width="1280" height="640" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="white" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="640" rx="36" fill="url(#bg)"/>
+  <rect width="1280" height="640" rx="36" fill="url(#grid)"/>
+  <g filter="url(#blur)">
+    <ellipse cx="240" cy="150" rx="220" ry="150" fill="url(#glowLeft)"/>
+    <ellipse cx="1040" cy="520" rx="260" ry="180" fill="url(#glowRight)"/>
+  </g>
+
+  <rect x="72" y="72" width="1136" height="496" rx="32" fill="url(#panel)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="72" y="72" width="1136" height="3" fill="url(#accent)"/>
+
+  <rect x="112" y="126" width="142" height="38" rx="19" fill="#0E1318" stroke="#1E2A31"/>
+  <circle cx="136" cy="145" r="6" fill="#53C5C5"/>
+  <text x="154" y="150" fill="#B6C0CA" font-size="16" font-family="Arial, sans-serif">Survival CAECE</text>
+
+  <text x="112" y="238" fill="#F6F7F8" font-size="72" font-weight="700" font-family="Arial, sans-serif">CAECE Path</text>
+  <text x="112" y="284" fill="#7EDCDC" font-size="28" font-weight="600" font-family="Arial, sans-serif">Interactive academic map for CAECE students</text>
+  <text x="112" y="340" fill="#9AA4AF" font-size="24" font-family="Arial, sans-serif">Correlativas, progreso y planificacion en una</text>
+  <text x="112" y="374" fill="#9AA4AF" font-size="24" font-family="Arial, sans-serif">experiencia visual mas clara que el formato tradicional.</text>
+
+  <rect x="112" y="426" width="192" height="52" rx="18" fill="url(#accent)"/>
+  <text x="144" y="458" fill="#071012" font-size="20" font-weight="700" font-family="Arial, sans-serif">Ver demo online</text>
+
+  <rect x="322" y="426" width="168" height="52" rx="18" fill="#11161C" stroke="#22303A"/>
+  <text x="356" y="458" fill="#D8DEE4" font-size="20" font-weight="600" font-family="Arial, sans-serif">Codigo privado</text>
+
+  <rect x="732" y="132" width="404" height="376" rx="26" fill="#0C1014" stroke="#1D2730"/>
+  <rect x="756" y="158" width="124" height="24" rx="12" fill="#142027"/>
+  <text x="782" y="175" fill="#8FA4B3" font-size="12" font-family="Arial, sans-serif">Mapa de carrera</text>
+
+  <rect x="756" y="208" width="82" height="34" rx="17" fill="#111922" stroke="#243544"/>
+  <text x="781" y="229" fill="#CBD5DE" font-size="14" font-family="Arial, sans-serif">1er anio</text>
+  <rect x="848" y="208" width="82" height="34" rx="17" fill="#111922" stroke="#243544"/>
+  <text x="873" y="229" fill="#CBD5DE" font-size="14" font-family="Arial, sans-serif">2do anio</text>
+  <rect x="940" y="208" width="82" height="34" rx="17" fill="#111922" stroke="#243544"/>
+  <text x="964" y="229" fill="#CBD5DE" font-size="14" font-family="Arial, sans-serif">3er anio</text>
+
+  <path d="M818 284C858 284 872 308 904 308C936 308 948 274 986 274" stroke="#2D4650" stroke-width="3"/>
+  <path d="M822 362C860 362 870 330 904 330C944 330 948 394 986 394" stroke="#2D4650" stroke-width="3"/>
+
+  <rect x="772" y="262" width="98" height="76" rx="18" fill="#13242A" stroke="#2E4B56"/>
+  <text x="788" y="289" fill="#53C5C5" font-size="13" font-family="Arial, sans-serif">MAT101</text>
+  <text x="788" y="314" fill="#ECF0F3" font-size="16" font-weight="700" font-family="Arial, sans-serif">Analisis I</text>
+
+  <rect x="772" y="342" width="98" height="76" rx="18" fill="#13242A" stroke="#2E4B56"/>
+  <text x="788" y="369" fill="#53C5C5" font-size="13" font-family="Arial, sans-serif">ALG102</text>
+  <text x="788" y="394" fill="#ECF0F3" font-size="16" font-weight="700" font-family="Arial, sans-serif">Algebra</text>
+
+  <rect x="902" y="286" width="106" height="84" rx="20" fill="#1A2228" stroke="#3C525E"/>
+  <text x="920" y="316" fill="#FACC15" font-size="13" font-family="Arial, sans-serif">PRO201</text>
+  <text x="920" y="343" fill="#F7F8F9" font-size="18" font-weight="700" font-family="Arial, sans-serif">Programacion</text>
+  <text x="920" y="363" fill="#F7F8F9" font-size="18" font-weight="700" font-family="Arial, sans-serif">II</text>
+
+  <rect x="1024" y="246" width="88" height="72" rx="18" fill="#11161C" stroke="#22303A"/>
+  <text x="1040" y="273" fill="#C7D0D8" font-size="13" font-family="Arial, sans-serif">BDD301</text>
+  <text x="1040" y="297" fill="#EEF2F5" font-size="16" font-weight="700" font-family="Arial, sans-serif">Datos</text>
+
+  <rect x="1024" y="366" width="88" height="72" rx="18" fill="#11161C" stroke="#22303A"/>
+  <text x="1040" y="393" fill="#C7D0D8" font-size="13" font-family="Arial, sans-serif">RED302</text>
+  <text x="1040" y="417" fill="#EEF2F5" font-size="16" font-weight="700" font-family="Arial, sans-serif">Redes</text>
+
+  <rect x="734" y="530" width="146" height="24" rx="12" fill="#122027"/>
+  <circle cx="750" cy="542" r="5" fill="#34D399"/>
+  <text x="764" y="547" fill="#9CB3BF" font-size="12" font-family="Arial, sans-serif">Progreso y desbloqueo visible</text>
+
+  <rect x="892" y="530" width="180" height="24" rx="12" fill="#19180E"/>
+  <circle cx="908" cy="542" r="5" fill="#FACC15"/>
+  <text x="922" y="547" fill="#CDBB72" font-size="12" font-family="Arial, sans-serif">Oferta de cursada integrada</text>
+</svg>
